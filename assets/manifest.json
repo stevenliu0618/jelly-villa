@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "stage": "greybox",
+  "note": "available:false means no Tripo GLB has been exported and verified yet. The runtime never fetches a missing slot; it shows an honest status and keeps the code-built fallback. After a verified GLB is placed in public/assets/models, set available:true and fill source with the real task id and generation date.",
+  "slots": {
+    "villa": {
+      "id": "villa",
+      "label": "Villa",
+      "available": false,
+      "statusMessage": "Tripo villa GLB not installed yet — code-built villa fallback in use.",
+      "url": "assets/models/villa.glb",
+      "rotationYBeforeDeg": 0,
+      "targetWidth": 1.62,
+      "targetDepth": 0.92,
+      "targetHeight": 1.42,
+      "fit": "uniform contain; recenter XZ; ground bottom at slot base",
+      "source": {
+        "modelName": null,
+        "tripoTaskId": null,
+        "generatedAt": null,
+        "license": "Tripo account terms; see assets-source/tripo/README.md"
+      },
+      "prompt": {
+        "title": "Jelly Villa — modern white tropical residence (Direction A: teak screens + midnight-navy frames)",
+        "text": "Modern white tropical resort villa, three stacked storeys with thin flat white roof slabs and deep overhangs, white stucco walls with warm teak slat screens and teak soffit accents, dark floor-to-ceiling glass curtain walls in slim deep midnight-navy window frames, deep navy balcony railings, stone base plinth, covered terrace with teak slat wall and simple lounge furniture, warm contemporary architectural model, clean silhouette, high detail, PBR materials, game-ready, isolated on neutral background. No landscape, no trees, no people, no text.",
+        "status": "prepared-not-submitted",
+        "customization": {
+          "choice": "A",
+          "chosenAt": "2026-12-21",
+          "summary": "White stucco + warm teak slat screens/soffit accents + deep midnight-navy window frames and balcony railings.",
+          "reason": "Keeps the white modern massing of the reference while making the glazing bands and balcony edges more legible and giving After a distinct, coherent material identity."
+        }
+      }
+    },
+    "yacht": {
+      "id": "yacht",
+      "label": "Day cruiser yacht",
+      "available": false,
+      "statusMessage": "Tripo yacht GLB not installed yet — code-built yacht fallback in use.",
+      "url": "assets/models/yacht.glb",
+      "rotationYBeforeDeg": 0,
+      "alignLongestAxisToZ": true,
+      "bowDirection": "+z",
+      "targetLength": 0.8,
+      "maxBeam": 0.31,
+      "waterlineFraction": 0.28,
+      "fit": "longest horizontal axis to +Z; scale to targetLength / maxBeam; estimate waterline at waterlineFraction of height and align to y=0",
+      "source": {
+        "modelName": null,
+        "tripoTaskId": null,
+        "generatedAt": null,
+        "license": "Tripo account terms; see assets-source/tripo/README.md"
+      },
+      "prompt": {
+        "title": "Jelly Villa — white & navy day cruiser",
+        "text": "Compact modern white and navy blue day cruiser yacht, pointed planing bow, white gelcoat upper hull, deep navy lower hull, cream cockpit seats, teak swim platform and deck, raked tinted windshield, slim white hardtop on dark supports, polished bow railing, twin outboard engines, one-piece isolated boat model, high detail, PBR materials, game-ready, no water, no people, no text.",
+        "status": "prepared-not-submitted"
+      }
+    }
+  }
+}
